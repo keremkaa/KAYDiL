@@ -1,5 +1,5 @@
 import sys
-from unittest import case
+import math
 
 class Ev:
     def ev(self, s):
@@ -44,5 +44,18 @@ class Ev:
                 elif tok == ">=":
                     if nomin >= accus: stack.append(1)
                     else: stack.append(0)
+                elif tok == "!=":
+                    if nomin != accus: stack.append(1)
+                    else: stack.append(0)
+                elif tok == "==":
+                    if nomin == accus: stack.append(1)
+                    else: stack.append(0)
+                elif tok == ">":
+                    if nomin > accus: stack.append(1)
+                    else: stack.append(0)
+                elif tok == "<":
+                    if nomin < accus: stack.append(1)
+                    else: stack.append(0)
+                elif tok == "?": stack.append(math.sqrt(nomin))
         return stack[0]
 Ev().ev(open(sys.argv[1]).read())
