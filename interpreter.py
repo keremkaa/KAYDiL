@@ -31,31 +31,30 @@ class Ev:
             else:
                 accus = stack.pop()
                 nomin = stack.pop()
-                if tok == "+":
-                    stack.append(nomin + accus)
-                elif tok == "-":
-                    stack.append(nomin - accus)
-                elif tok == "*":
-                    stack.append(nomin * accus)
-                elif tok == "/":
-                    stack.append(nomin / accus)
-                elif tok == "%":
-                    stack.append(nomin % accus)
-                elif tok == ">=":
-                    if nomin >= accus: stack.append(1)
-                    else: stack.append(0)
-                elif tok == "!=":
-                    if nomin != accus: stack.append(1)
-                    else: stack.append(0)
-                elif tok == "==":
-                    if nomin == accus: stack.append(1)
-                    else: stack.append(0)
-                elif tok == ">":
-                    if nomin > accus: stack.append(1)
-                    else: stack.append(0)
-                elif tok == "<":
-                    if nomin < accus: stack.append(1)
-                    else: stack.append(0)
-                elif tok == "?": stack.append(math.sqrt(nomin))
+                match tok:
+                    case "+": stack.append(nomin + accus)
+                    case "-": stack.append(nomin - accus)
+                    case "*": stack.append(nomin * accus)
+                    case "/": stack.append(nomin / accus)
+                    case "%": stack.append(nomin % accus)
+                    case ">=":
+                        if nomin >= accus: stack.append(1)
+                        else: stack.append(0)
+                    case "!=": 
+                        if nomin != accus: stack.append(1)
+                        else: stack.append(0)
+                    case "==":
+                        if nomin > accus: stack.append(1)
+                        else: stack.append(0)
+                    case ">":
+                        if nomin > accus: stack.append(1)
+                        else: stack.append(0)
+                    case "<":
+                        if nomin < accus: stack.append(1)
+                        else: stack.append(0)
+                    case "<=":
+                        if nomin <= accus: stack.append(1)
+                        else: stack.append(0)
+                    case "sqrt": stack.append(math.sqrt(nomin))
         return stack[0]
 Ev().ev(open(sys.argv[1]).read())

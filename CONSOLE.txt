@@ -1,61 +1,9 @@
-sphere = 0
-cuboid = 0
-cube = 0
-triPrism = 0
-prism = 0
-calc = 1
+a = 4
+b = 4
 
-while sphere 1 ==
-   r = 10
-   
-   const = 4 3 /
-   radius = r r *
-   radius = r radius *
-   withoutPi = const radius *
-   pi = 31415 1000 /
-   vol = withoutPi pi *
-   sphere = 0
-end
+multCheck = a b *
+subCheck = a b -
+addCheck = a b +
+divCheck = a b /
+sqrtCheck = a 0 sqrt
 
-while cuboid 1 ==
-   base = 10
-   width = 10
-   length = 200
-
-   faceArea = base width *
-   vol = faceArea length *
-   cuboid = 0
-end
-
-while cube 1 ==
-   side = 2
-   
-   faceArea = side side *
-   vol = faceArea side *
-   cube = 0
-end
-
-while triPrism 1 ==
-   base = 14
-   perpH = 2
-   length = 17   
-
-   triArea = base perpH *
-   triArea = triArea 2 /
-   vol = triArea length *
-   triPrism = 0
-end
-
-while prism 1 ==
-   faceArea = 200
-   length = 20
-   
-   vol = faceArea length *
-   prism = 0
-end
-
-while calc 1 ==
-   a = 25 29  /
-   a = a 100 *
-   calc = 0
-end
