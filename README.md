@@ -45,7 +45,7 @@ KAYDiL is a very simplistic stack based programming language made for fun using 
 notation equations, an equation in KAYDiL ALWAYS has 2 integers (no real values),the integer on 
 the left is regarded to as the nomin and the integer on the right is the accus.
 
-    > x = 2 2 +
+    x = 2 2 +
 
 ## Guide for operations syntax 
 
@@ -65,12 +65,12 @@ For text outputs the "yolla" operation is used which takes in an ascii nomin and
   1 - If the accus is not equal to zero, the values of nomin and accus are set into chars using ASCII 
   and the accus is concatenated to the nomin.
 
-    > AA = 65 65 yolla
+    AA = 65 65 yolla
 
   2 - If the accus is equal to zero, the nomin integer is taken as a word with letters split up by zeros
   ,each zero is removed the remaining values are converted to ASCII and concatenated from left to right.
 
-    > HELLO 72069076076079079 0 yolla
+    HELLO = 72069076076079079 0 yolla
 
   NB: This method has a bug where the final character may be needed to repeated twice as seen above, this 
   will be fixed ASAP
@@ -81,7 +81,7 @@ KAYDiL currently only uses a while loop, this can be repurposed into a for loop 
 this is inefficient and will be improved later. The while loop works by searching for the nearest "end"
 , thus nested while loops do not work in KAYDiL, this will be improved later. 
 
-    > while x 100 <
-      > x = x 2 *
-    > end 
+    while x 100 <
+      x = x 2 *
+    end 
 
