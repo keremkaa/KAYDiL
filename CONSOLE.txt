@@ -1,9 +1,13 @@
-a = 4
-b = 4
+areaRule = 1 
 
-multCheck = a b *
-subCheck = a b -
-addCheck = a b +
-divCheck = a b /
-sqrtCheck = a 0 sqrt
+while areaRule 1 ==
+	a = 4
+	b = 16
+	C = 80
+	
+	a = 2 a / 
+	ab = a b *
+	C = C 0 sin
+	area = ab C *
+end
 
